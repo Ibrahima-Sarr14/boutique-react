@@ -1,0 +1,3 @@
+type EnteteProps = {
+  nombreArticles: prix;
+};
