@@ -1,32 +1,32 @@
-# React + TypeScript + Vite
+# Mini-boutique React
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Application de mini-boutique (catalogue, recherche, filtre et panier) développée avec React et TypeScript dans le cadre de l'Atelier 2.
 
-Currently, two official plugins are available:
+## Installation et lancement
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Fonctionnalités
+
+- Affichage du catalogue de produits.
+- Recherche par nom et filtre par catégorie.
+- Ajout de produits au panier.
+- Modification des quantités et retrait d'un produit.
+- Calcul automatique du nombre d'articles et du total.
+
+## Questions de comparaison
+
+### 1. Combien de fois écriviez-vous afficherPanier() ou afficherCatalogue() dans l'atelier 1 ? Et dans l'atelier 2 ?
+
+Dans l'atelier 1, afficherPanier() était appelée 7 fois et afficherCatalogue était utilisée 5 fois (3 appels directs et 2 écouteurs d'événements). Dans l'atelier 2, je ne les appelle jamais : quand un état change, React réaffiche automatiquement les composants concernés.
+
+### 2. Quels fichiers sont identiques dans les deux ateliers ? Pourquoi ?
+
+Les fichiers types.ts, catalogue.ts, outils.ts et panier.ts sont identiques. Ils ne manipulent pas la page : ils contiennent seulement les types, les données et les calculs. Ils fonctionnent donc aussi bien avec React.
+
+### 3. Citez un avantage de React que vous avez ressenti, et une difficulté.
+
+Un avantage de React est la réutilisation des composants et l'actualisation automatique de l'interface. Une difficulté rencontrée est la gestion des états et le passage des props entre les composants.
