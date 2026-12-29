@@ -16,7 +16,6 @@ function CarteProduit({ produit, onAjouter }: CarteProduitProps) {
 
       <p className="prix">{formatPrix(produit.prix)}</p>
 
-      <p>Stock disponible : {produit.stock}</p>
 
       <button
         type="button"
