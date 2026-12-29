@@ -15,9 +15,9 @@ function BarreFiltres({
   onCategorieChange,
 }: BarreFiltresProps) {
   return (
-    <div className="barre-filtres">
+    <div className="filtres">
       <input
-        type="text"
+        type="search"
         placeholder="Rechercher un produit..."
         value={recherche}
         onChange={(e) => onRechercheChange(e.target.value)}
