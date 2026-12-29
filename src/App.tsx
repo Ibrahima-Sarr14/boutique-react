@@ -59,7 +59,7 @@ function App() {
         <Panier
           lignes={panier}
           onChangerQuantite={gererChangementQuantite}
-          onSupprimer={gererSuppression}
+          onRetirer={gererSuppression}
         />
       </main>
     </>
